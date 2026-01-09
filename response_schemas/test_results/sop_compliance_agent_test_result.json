@@ -1,0 +1,29 @@
+{
+  "agent_name": "SOP Compliance Agent",
+  "agent_id": "6960e3a85e0239738a8378b1",
+  "test_message": "Evaluate dispute: Unauthorized $450 charge, reported within 30 days, customer claims no knowledge of transaction, merchant is TechStore Online. Check SOP policies and determine eligibility.",
+  "expected_purpose": "policy compliance check",
+  "timestamp": "2026-01-09T11:19:29.944500",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "applicable_policy": "unauthorized_transaction",
+      "meets_criteria": true,
+      "recommendation": "approve",
+      "policy_excerpt": "Unauthorized Transactions: Approve if reported within 60 days, no prior pattern of disputes",
+      "evaluation_details": {
+        "within_time_window": true,
+        "documentation_adequate": true,
+        "escalation_flags": [],
+        "confidence_level": "high"
+      }
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-16T09:13:25Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"applicable_policy\": \"unauthorized_transaction\",\n    \"meets_criteria\": true,\n    \"recommendation\": \"approve\",\n    \"policy_excerpt\": \"Unauthorized Transactions: Approve if reported within 60 days, no prior pattern of disputes\",\n    \"evaluation_details\": {\n      \"within_time_window\": true,\n      \"documentation_adequate\": true,\n      \"escalation_flags\": [],\n      \"confidence_level\": \"high\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"SOP Compliance Agent\",\n    \"timestamp\": \"2024-06-16T09:13:25Z\"\n  }\n}"
+}

@@ -1,0 +1,98 @@
+{
+  "agent_name": "Dispute Analysis Manager",
+  "agent_id": "6960e3c2c57d451439d4a911",
+  "agent_purpose": "manager",
+  "description": "Coordinates sub-agents to produce unified dispute decision with confidence score and reasoning",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "decision": "string",
+      "confidence_score": "number",
+      "reasoning": "string",
+      "transaction_data": {
+        "transaction_found": "boolean",
+        "transaction_verified": "boolean",
+        "amount_matches": "boolean",
+        "merchant_matches": "boolean"
+      },
+      "policy_findings": {
+        "applicable_policy": "string",
+        "meets_criteria": "boolean",
+        "policy_recommendation": "string",
+        "compliance_notes": "string"
+      },
+      "next_steps": [
+        "string"
+      ],
+      "case_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "decision": "approved",
+      "confidence_score": 0.95,
+      "reasoning": "Transaction Analyzer Agent confirmed the $450 TechStore Online transaction on March 15, 2024, exists, with matching details as disputed. The customer's account is in good standing with no negative history, and a single minor prior dispute (approved). SOP Compliance validated policy fit for unauthorized transaction: reported within the allowable 60-day window, no high risk of dispute fraud, and all evidence/documentation satisfactory. Thus, per both transaction verification and policy alignment, the dispute is approved.",
+      "transaction_data": {
+        "transaction_found": true,
+        "transaction_verified": true,
+        "amount_matches": true,
+        "merchant_matches": true
+      },
+      "policy_findings": {
+        "applicable_policy": "unauthorized_transaction",
+        "meets_criteria": true,
+        "policy_recommendation": "approve",
+        "compliance_notes": "Dispute reported on time, no pattern of abuse, fits approval SOP."
+      },
+      "next_steps": [
+        "Credit amount of $450 to customer account #12345.",
+        "Notify customer of dispute approval and credit.",
+        "Monitor account for further suspicious activity."
+      ],
+      "case_summary": "Dispute approved: Customer disputed $450 charge from TechStore Online on March 15, 2024, as unauthorized. Transaction and details verified; SOP policy criteria fully met. High confidence approval; proceed with credit/refund process."
+    },
+    "metadata": {
+      "agent_name": "Dispute Analysis Manager",
+      "timestamp": "2024-06-17T11:10:05Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T11:19:51.895981",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "decision": "approved",
+      "confidence_score": 0.95,
+      "reasoning": "Transaction Analyzer Agent confirmed the $450 TechStore Online transaction on March 15, 2024, exists, with matching details as disputed. The customer's account is in good standing with no negative history, and a single minor prior dispute (approved). SOP Compliance validated policy fit for unauthorized transaction: reported within the allowable 60-day window, no high risk of dispute fraud, and all evidence/documentation satisfactory. Thus, per both transaction verification and policy alignment, the dispute is approved.",
+      "transaction_data": {
+        "transaction_found": true,
+        "transaction_verified": true,
+        "amount_matches": true,
+        "merchant_matches": true
+      },
+      "policy_findings": {
+        "applicable_policy": "unauthorized_transaction",
+        "meets_criteria": true,
+        "policy_recommendation": "approve",
+        "compliance_notes": "Dispute reported on time, no pattern of abuse, fits approval SOP."
+      },
+      "next_steps": [
+        "Credit amount of $450 to customer account #12345.",
+        "Notify customer of dispute approval and credit.",
+        "Monitor account for further suspicious activity."
+      ],
+      "case_summary": "Dispute approved: Customer disputed $450 charge from TechStore Online on March 15, 2024, as unauthorized. Transaction and details verified; SOP policy criteria fully met. High confidence approval; proceed with credit/refund process."
+    },
+    "metadata": {
+      "agent_name": "Dispute Analysis Manager",
+      "timestamp": "2024-06-17T11:10:05Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,69 @@
+{
+  "agent_name": "SOP Compliance Agent",
+  "agent_id": "6960e3a85e0239738a8378b1",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates dispute against SOP policies and determines approval recommendation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "applicable_policy": "string",
+      "meets_criteria": "boolean",
+      "recommendation": "string",
+      "policy_excerpt": "string",
+      "evaluation_details": {
+        "within_time_window": "boolean",
+        "documentation_adequate": "boolean",
+        "escalation_flags": [
+          "any"
+        ],
+        "confidence_level": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "applicable_policy": "unauthorized_transaction",
+      "meets_criteria": true,
+      "recommendation": "approve",
+      "policy_excerpt": "Unauthorized Transactions: Approve if reported within 60 days, no prior pattern of disputes",
+      "evaluation_details": {
+        "within_time_window": true,
+        "documentation_adequate": true,
+        "escalation_flags": [],
+        "confidence_level": "high"
+      }
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-16T09:13:25Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T11:19:29.945103",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "applicable_policy": "unauthorized_transaction",
+      "meets_criteria": true,
+      "recommendation": "approve",
+      "policy_excerpt": "Unauthorized Transactions: Approve if reported within 60 days, no prior pattern of disputes",
+      "evaluation_details": {
+        "within_time_window": true,
+        "documentation_adequate": true,
+        "escalation_flags": [],
+        "confidence_level": "high"
+      }
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-16T09:13:25Z"
+    }
+  },
+  "test_passed": true
+}

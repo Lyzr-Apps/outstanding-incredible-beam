@@ -1,0 +1,48 @@
+{
+  "agent_name": "Resolution Communication Agent",
+  "agent_id": "6960e3fc5e0239738a8378ca",
+  "test_message": "Create customer communication for: Decision=APPROVED, Amount=$450, Merchant=TechStore Online, Reason=Unauthorized transaction within policy window, no prior disputes found, meets SOP criteria for approval. Include next steps and timeline.",
+  "expected_purpose": "customer communication",
+  "timestamp": "2026-01-09T11:19:59.299597",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "decision_summary": "Your dispute for the $450 unauthorized transaction at TechStore Online has been approved.",
+      "explanation": "We have reviewed your claim regarding the unauthorized transaction of $450 made at TechStore Online. Based on our investigation, we verified that the transaction occurred within the policy window for reporting unauthorized charges and found no prior disputes related to this transaction on your account. Your claim meets our standard operating criteria for approval, so we are moving forward with issuing a refund.",
+      "next_steps": [
+        "No further action is needed from you at this time.",
+        "You will see a credit of $450 posted to your account shortly.",
+        "Monitor your account for the refund and let us know if you do not see the credit by the indicated date."
+      ],
+      "timeline": {
+        "resolution_date": "2024-06-28",
+        "credit_posting_date": "2024-06-30",
+        "appeal_deadline": null
+      },
+      "supporting_evidence": {
+        "transaction_verification": "Confirmed the $450 charge at TechStore Online was unauthorized and reported within the eligible timeframe.",
+        "policy_basis": "Our Unauthorized Transaction Policy allows for approval and reimbursement if reported within the qualifying window and no prior disputes are recorded.",
+        "key_factors": [
+          "Transaction reported within policy timeframe",
+          "No prior disputes for this charge",
+          "Meets all criteria under the standard operating procedure"
+        ]
+      },
+      "customer_actions_required": [
+        "Monitor your account for the $450 credit by 2024-06-30."
+      ],
+      "contact_information": {
+        "support_email": "support@yourbank.com",
+        "support_phone": "1-800-555-1234",
+        "case_reference": "TSO-20240628-001"
+      }
+    },
+    "metadata": {
+      "agent_name": "Resolution Communication Agent",
+      "timestamp": "2024-06-27T17:32:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"decision_summary\": \"Your dispute for the $450 unauthorized transaction at TechStore Online has been approved.\",\n    \"explanation\": \"We have reviewed your claim regarding the unauthorized transaction of $450 made at TechStore Online. Based on our investigation, we verified that the transaction occurred within the policy window for reporting unauthorized charges and found no prior disputes related to this transaction on your account. Your claim meets our standard operating criteria for approval, so we are moving forward with issuing a refund.\",\n    \"next_steps\": [\n      \"No further action is needed from you at this time.\",\n      \"You will see a credit of $450 posted to your account shortly.\",\n      \"Monitor your account for the refund and let us know if you do not see the credit by the indicated date.\"\n    ],\n    \"timeline\": {\n      \"resolution_date\": \"2024-06-28\",\n      \"credit_posting_date\": \"2024-06-30\",\n      \"appeal_deadline\": null\n    },\n    \"supporting_evidence\": {\n      \"transaction_verification\": \"Confirmed the $450 charge at TechStore Online was unauthorized and reported within the eligible timeframe.\",\n      \"policy_basis\": \"Our Unauthorized Transaction Policy allows for approval and reimbursement if reported within the qualifying window and no prior disputes are recorded.\",\n      \"key_factors\": [\n        \"Transaction reported within policy timeframe\",\n        \"No prior disputes for this charge\",\n        \"Meets all criteria under the standard operating procedure\"\n      ]\n    },\n    \"customer_actions_required\": [\n      \"Monitor your account for the $450 credit by 2024-06-30.\"\n    ],\n    \"contact_information\": {\n      \"support_email\": \"support@yourbank.com\",\n      \"support_phone\": \"1-800-555-1234\",\n      \"case_reference\": \"TSO-20240628-001\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Resolution Communication Agent\",\n    \"timestamp\": \"2024-06-27T17:32:00Z\"\n  }\n}"
+}

@@ -1,0 +1,73 @@
+{
+  "agent_name": "Dispute Intake Agent",
+  "agent_id": "6960e3e65e0239738a8378c5",
+  "agent_purpose": "parser",
+  "description": "Extracts structured dispute details from customer conversation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "transaction_date": "string",
+      "amount": "number",
+      "merchant": "string",
+      "dispute_reason": "string",
+      "customer_statement": "string",
+      "case_summary": "string",
+      "additional_details": {
+        "prior_contact_with_merchant": "boolean",
+        "merchant_response": "string",
+        "supporting_documentation": "string",
+        "urgency_level": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "transaction_date": "2024-03-15",
+      "amount": 450.0,
+      "merchant": "TechStore Online",
+      "dispute_reason": "unauthorized_transaction",
+      "customer_statement": "There was a $450 charge on my card from TechStore Online on March 15th that I didn't authorize. I never made this purchase and I don't recognize this merchant.",
+      "case_summary": "The customer is disputing a $450 charge from TechStore Online on March 15th, 2024. The customer states that they did not authorize this transaction and do not recognize the merchant.",
+      "additional_details": {
+        "prior_contact_with_merchant": false,
+        "merchant_response": "",
+        "supporting_documentation": "",
+        "urgency_level": "medium"
+      }
+    },
+    "metadata": {
+      "agent_name": "Dispute Intake Agent",
+      "timestamp": "2024-06-19T13:40:31Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T11:19:11.314549",
+  "test_message_used": "Parse this sample text for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "transaction_date": "2024-03-15",
+      "amount": 450.0,
+      "merchant": "TechStore Online",
+      "dispute_reason": "unauthorized_transaction",
+      "customer_statement": "There was a $450 charge on my card from TechStore Online on March 15th that I didn't authorize. I never made this purchase and I don't recognize this merchant.",
+      "case_summary": "The customer is disputing a $450 charge from TechStore Online on March 15th, 2024. The customer states that they did not authorize this transaction and do not recognize the merchant.",
+      "additional_details": {
+        "prior_contact_with_merchant": false,
+        "merchant_response": "",
+        "supporting_documentation": "",
+        "urgency_level": "medium"
+      }
+    },
+    "metadata": {
+      "agent_name": "Dispute Intake Agent",
+      "timestamp": "2024-06-19T13:40:31Z"
+    }
+  },
+  "test_passed": true
+}

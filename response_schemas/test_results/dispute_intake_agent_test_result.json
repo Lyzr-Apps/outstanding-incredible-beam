@@ -1,0 +1,31 @@
+{
+  "agent_name": "Dispute Intake Agent",
+  "agent_id": "6960e3e65e0239738a8378c5",
+  "test_message": "I need to dispute a charge. There was a $450 charge on my card from TechStore Online on March 15th that I didn't authorize. I never made this purchase and I don't recognize this merchant.",
+  "expected_purpose": "conversational intake",
+  "timestamp": "2026-01-09T11:19:11.313341",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "transaction_date": "2024-03-15",
+      "amount": 450.0,
+      "merchant": "TechStore Online",
+      "dispute_reason": "unauthorized_transaction",
+      "customer_statement": "There was a $450 charge on my card from TechStore Online on March 15th that I didn't authorize. I never made this purchase and I don't recognize this merchant.",
+      "case_summary": "The customer is disputing a $450 charge from TechStore Online on March 15th, 2024. The customer states that they did not authorize this transaction and do not recognize the merchant.",
+      "additional_details": {
+        "prior_contact_with_merchant": false,
+        "merchant_response": "",
+        "supporting_documentation": "",
+        "urgency_level": "medium"
+      }
+    },
+    "metadata": {
+      "agent_name": "Dispute Intake Agent",
+      "timestamp": "2024-06-19T13:40:31Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"transaction_date\": \"2024-03-15\",\n    \"amount\": 450.00,\n    \"merchant\": \"TechStore Online\",\n    \"dispute_reason\": \"unauthorized_transaction\",\n    \"customer_statement\": \"There was a $450 charge on my card from TechStore Online on March 15th that I didn't authorize. I never made this purchase and I don't recognize this merchant.\",\n    \"case_summary\": \"The customer is disputing a $450 charge from TechStore Online on March 15th, 2024. The customer states that they did not authorize this transaction and do not recognize the merchant.\",\n    \"additional_details\": {\n      \"prior_contact_with_merchant\": false,\n      \"merchant_response\": \"\",\n      \"supporting_documentation\": \"\",\n      \"urgency_level\": \"medium\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Dispute Intake Agent\",\n    \"timestamp\": \"2024-06-19T13:40:31Z\"\n  }\n}"
+}
